@@ -41,7 +41,7 @@ FITOSAVIA es un biosensor IoT de bajo costo y no destructivo. Mide la resistenci
 | Caja | Registro IP55 |
 
 Lista completa: [`hardware/BOM.md`](hardware/BOM.md)  
-Esquema de pines y cableado: [`hardware/WIRING.md`](hardware/WIRING.md)
+Esquema de pines y cableado: [`hardware/WIRING.md`](hardware/WIRING.md) · [Diagrama de conexiones](hardware/WIRING.md#diagrama-de-conexiones-mermaid)
 
 ```
 ESP32 3V3 ──► ADS1115 VDD, DHT22
